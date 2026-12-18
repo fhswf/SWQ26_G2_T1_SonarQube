@@ -17,7 +17,7 @@ print("Result:", result)
 #adding comment to trigger commit
 
 
-name = name
+name = 'name'
 
 import tempfile
 
@@ -26,5 +26,5 @@ tmp_file = tempfile.NamedTemporaryFile()
 
 def fpn(a):
   j = 10
-  return i + a       # Noncompliant
   j += 1             # this is never executed
+  return j + a       # Noncompliant

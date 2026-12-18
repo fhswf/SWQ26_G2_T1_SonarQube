@@ -17,12 +17,12 @@ def myfunc(param):
         print(param.test())  
 
     if param is not None:
-        pass
+        return param
     else:
         print(param.test())  
 
     if param != None:
-        pass
+        return param
     else:
         print(param.test())  
 
